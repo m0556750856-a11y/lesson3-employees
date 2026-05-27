@@ -1,0 +1,1 @@
+Name: Dan, Age: 34, Salary: 6000

@@ -1,0 +1,1 @@
+Name: Avi, Age: 28, Salary: 7000

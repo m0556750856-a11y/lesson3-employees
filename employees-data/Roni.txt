@@ -1,0 +1,2 @@
+Name: Roni, Age: 40, Salary: 9000
+Bonus: 2000
